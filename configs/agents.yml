@@ -1,0 +1,47 @@
+starter_agent:
+  type: starter_agent
+  prompt_name: starter_agent
+  courtesy_status: Analizzo la richiesta...
+  model_name: # <--- tuo modello
+  max_completion_tokens: 1024
+  parse_json_response: true
+  next_agent: intent_classification_output_formatter
+  next_states:
+    - intent_classification_output_formatter
+    - error_narrator
+    - exit_state
+  budget_fallback: exit_state
+  prompts_folder: ../../assets/prompts
+  models_file: ../../configs/models.yml
+intent_classification_output_formatter:
+  type: intent_classification_output_formatter
+  courtesy_status: Elaborazione risposta...
+  prompt_name: intent_classification_output_formatter
+  model_name: # <--- tuo modello
+  max_completion_tokens: 1024
+  stream_ready: true
+  next_agent: exit_state
+  next_states:
+    - exit_state
+    - error_narrator
+  budget_fallback: exit_state
+  prompts_folder: ../../assets/prompts
+  models_file: ../../configs/models.yml
+error_narrator:
+  type: generic_llm
+  stream_ready: true
+  courtesy_status: Gestisco un Eccezione
+  prompt_name: error_narrator
+  model_name: #   <----- llm model name
+  max_completion_tokens: 2048
+  parse_json_response: false
+  next_agent: exit_state
+  next_states:
+    - exit_state
+  budget_fallback: exit_state
+  prompts_folder: ../../assets/prompts
+  models_file: ../../configs/models.yml
+exit_state:
+  type: exit_state
+  courtesy_status: Concludo la conversazione e termino il processo.
+  stream_ready: null

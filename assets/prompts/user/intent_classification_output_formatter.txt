@@ -1,0 +1,8 @@
+### DATI DI INPUT
+
+**Domanda Utente:**
+"{natural_language_question}"
+
+**Risultato Classificazione (JSON):**
+```json
+{intent_classification_json}

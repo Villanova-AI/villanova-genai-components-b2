@@ -1,0 +1,15 @@
+### DATI DI INPUT
+
+* **Richiesta corrente dell'utente**:
+"{natural_language_question}"
+
+* **Cronologia della conversazione**:
+<CONVERSATION_HISTORY>
+{conversation_history}
+</CONVERSATION_HISTORY>
+
+### ISTRUZIONI DI OUTPUT
+
+* Analizza l'input e classifica l'intento secondo le categorie definite (DATA_RETRIEVAL, ANALYTICS, SMALL_TALK, OUT_OF_SCOPE).
+* L'output deve essere **esclusivamente** un oggetto JSON valido, racchiuso rigorosamente tra i tag <JSON> e </JSON>.
+* Non inserire nessun testo, commento o markdown aggiuntivo al di fuori dei tag.

@@ -1,0 +1,18 @@
+### CONTESTO OPERATIVO
+
+* **Storico della conversazione**:
+{conversation_history}
+
+* **Richiesta che ha generato l'errore**:
+"{current_question}"
+
+### LOG ERRORE TECNICO
+Il sistema ha riscontrato la seguente eccezione:
+<ERROR_LOG>
+{error}
+</ERROR_LOG>
+
+### TASK
+* Genera un messaggio di risposta per l'utente finale.
+* Il messaggio deve essere empatico e professionale, spiegando l'accaduto in linguaggio naturale senza tecnicismi eccessivi.
+* Includi sempre la tabella tecnica in calce alla risposta per il debugging.
