@@ -1,0 +1,43 @@
+# === THEME & BRANDING ===
+APP_PRIMARY_COLOR: "#7817d3"          # Bot's primary colour
+APP_SECONDARY_COLOR: "#31314c"        # Bot's secondary colour
+PROJECT_LANDING_HTML_AFTER_IMG: ""    # Optional HTML content below landing image
+
+# === FEATURE FLAGS ===
+USE_SPARQL: false                     # Enable/disable SPARQL
+USE_SQL: true                         # Enable/Disable SQL
+USE_ELASTIC: false                    # Enable/disable Elasticsearch
+USE_DYNAMIC_PROMPTER: false           # Enable/disable dynamic prompter
+SHOW_SOURCES: false                   # Show sources in answers
+ALLOW_COLLECTION_SELECT: false        # Allow user to switch between JanaRag collections
+
+DETAILS_TABS:
+  b2_starter_agent:
+    tab_order: 4
+    label: "Starter"
+    advanced: true
+    visualizer: 
+      - "json_e"
+      - "ra"
+  b3_question_rephraser:
+    tab_order: 2
+    label: "Rephraser"
+    visualizer: 
+      - "json_editor"
+      - "raw"
+  entity_normalizer:
+    tab_order: 3
+    label: "Entities"
+    visualizer: 
+      - "json_editor"
+      - "raw"
+  query_executor:
+    tab_order: 1
+    label: "Results"
+    visualizer:
+      - "json_editor"
+      - "raw"
+      - "table_view"
+
+# === LANGUAGE ===
+APP_LOCALE: "en"                      # leave empty to use browser default

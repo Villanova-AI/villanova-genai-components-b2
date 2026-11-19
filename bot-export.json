@@ -1,0 +1,32 @@
+{
+  "format": "jana-bot-export",
+  "version": 1,
+  "exportedAt": "2026-11-02T15:27:16.802Z",
+  "bot": {
+    "name": "b2_component",
+    "title": "B2 Component",
+    "description": "Generic template bot that classifies the intent of a natural-language question about data (lookup, aggregation, comparison, trend, ranking, schema, not a data query) and returns a JSON with intent, confidence and reason. The list of intents is in the context map and can be changed per project, also at runtime via API."
+  },
+  "configs": {
+    "frontend": {
+      "path": "configs/project-constants.yaml",
+      "filename": "project-constants.yaml",
+      "mimetype": "application/yaml"
+    },
+    "backend": {
+      "path": "configs/backend_config.yaml",
+      "filename": "backend_config.yaml",
+      "mimetype": "application/x-yaml"
+    },
+    "style": null
+  },
+  "assets": {
+    "icon": null,
+    "logo": null,
+    "others": []
+  },
+  "data": {
+    "prompts": "data/prompts.json",
+    "context": "data/context.json"
+  }
+}

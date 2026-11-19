@@ -1,0 +1,85 @@
+auth_configuration:
+  keycloak_endpoint_internal: # <----- your Keycloak internal endpoint
+  keycloak_endpoint_external: # <----- your Keycloak external endpoint
+  client_id: # <----- your Keycloak client id
+  realm_name: # <----- your Keycloak realm
+  enable_auth: true
+  verify: false
+  roles:
+    admin: jana_admin
+    write: jana_write
+    read: jana_read
+agents_configuration:
+  intent_classifier:
+    type: marshalled_llm
+    prompt_name: intent_classifier
+    model_name: # <----- llm model name
+    marshalled_json_fields:
+    - intent
+    - confidence
+    max_completion_tokens: 1024
+    courtesy_status: Classifying the request.
+    stream_ready: true
+    next_agent: exit_state
+    next_states:
+    - exit_state
+    budget_fallback: exit_state
+    models_file: ../../configs/models.yml
+    prompts_folder: ../../assets/b2_component_prompts
+    schema_folder: ../../assets/backend/blazegraph/mappings
+  exit_state:
+    type: exit_state
+    courtesy_status: Done.
+    stream_ready: null
+    next_agent: null
+    next_states: []
+    models_file: ../../configs/models.yml
+    prompts_folder: ../../assets/b2_component_prompts
+    schema_folder: ../../assets/backend/blazegraph/mappings
+  error_narrator:
+    type: marshalled_llm
+    prompt_name: error_narrator
+    courtesy_status: Gestisco un'eccezione
+    model_name: # <----- llm model name
+    max_completion_tokens: 2048
+    marshalled_json_fields: []
+    parse_json_response: false
+    stream_ready: true
+    next_agent: exit_state
+    next_states:
+    - exit_state
+    budget_fallback_state: exit_state
+    prompts_folder: ../../assets/b2_component_prompts
+    models_file: ../../configs/models.yml
+    schema_folder: ../../assets/backend/blazegraph/mappings
+jana_rag_configuration: {}
+pipeline_configuration:
+  start_agent: intent_classifier
+start_agent: intent_classifier
+graph_clusters: []
+graph_layout:
+  error_narrator:
+    x: -29.5
+    y: 147
+  intent_classifier:
+    x: -25
+    y: -75.5
+hidden_nodes: []
+start_end_layout: {}
+overlay_positions:
+  graph_options:
+    x: 0
+    y: 0
+  controls:
+    x: 0
+    y: 0
+  minimap:
+    x: 0
+    y: 0
+edge_visibility:
+  next_state: true
+  budget_fallback_edge: true
+  graph_edge: true
+edge_labels_visible: false
+arc_style: curve
+attachment_points: 1

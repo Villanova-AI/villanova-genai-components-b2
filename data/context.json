@@ -1,0 +1,196 @@
+{
+  "project_name": {
+    "description": "Nome del progetto/bot corrente.",
+    "value": "b2_component",
+    "agents": [],
+    "produced_by": "static_bot_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981008+00:00"
+  },
+  "current_date": {
+    "description": "Data corrente (YYYY-MM-DD), ricalcolata a ogni richiesta.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981018+00:00"
+  },
+  "day": {
+    "description": "Giorno del mese corrente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981021+00:00"
+  },
+  "month": {
+    "description": "Mese corrente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981023+00:00"
+  },
+  "year": {
+    "description": "Anno corrente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981025+00:00"
+  },
+  "current_question": {
+    "description": "Ultima richiesta dell'utente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981027+00:00"
+  },
+  "conversation_history": {
+    "description": "Storico della conversazione formattato (ultimi 10 messaggi).",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981030+00:00"
+  },
+  "chat_id": {
+    "description": "Id della chat corrente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981031+00:00"
+  },
+  "message_id": {
+    "description": "Id del messaggio corrente.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981034+00:00"
+  },
+  "turn": {
+    "description": "Numero del turno di chat corrente: 1 alla prima richiesta dell'utente, +1 a ogni richiesta successiva della stessa chat.",
+    "value": 0,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981035+00:00"
+  },
+  "metadata": {
+    "description": "Metadata della request.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981037+00:00"
+  },
+  "request_has_metadata": {
+    "description": "True se la request contiene metadata non vuoti.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981040+00:00"
+  },
+  "document_generation_second_turn": {
+    "description": "True nella seconda chiamata della generazione documentale (solo metadata, niente testo).",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981042+00:00"
+  },
+  "mcp_full_catalog": {
+    "description": "Catalogo dei tool MCP disponibili, per server.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981044+00:00"
+  },
+  "jana_rag_pkg_id": {
+    "description": "pkg_id usato dall'agente jana_rag.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981046+00:00"
+  },
+  "jana_rag_collection_id": {
+    "description": "collection_id usato dall'agente jana_rag.",
+    "value": null,
+    "agents": [],
+    "produced_by": "dynamic_system_context",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981048+00:00"
+  },
+  "output_error_narrator": {
+    "description": "Output dell'agente 'error_narrator' (type: marshalled_llm).",
+    "value": null,
+    "agents": [
+      "error_narrator"
+    ],
+    "produced_by": "agent",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981073+00:00"
+  },
+  "output_exit_state": {
+    "description": "Output dell'agente 'exit_state' (type: exit_state).",
+    "value": null,
+    "agents": [
+      "exit_state"
+    ],
+    "produced_by": "agent",
+    "message_id": "",
+    "created_at": "2026-07-21T08:58:34.981075+00:00"
+  },
+  "output_intent_classifier": {
+    "description": "Output dell'agente 'intent_classifier' (type: marshalled_llm).",
+    "value": null,
+    "agents": [
+      "intent_classifier"
+    ],
+    "produced_by": "agent",
+    "message_id": "",
+    "created_at": "2026-10-27T14:06:35.652244+00:00"
+  },
+  "intent": {
+    "description": "Campo 'intent' propagato dall'agente 'intent_classifier' (type: marshalled_llm).",
+    "value": null,
+    "agents": [
+      "intent_classifier"
+    ],
+    "produced_by": "agent",
+    "message_id": "",
+    "created_at": "2026-10-27T14:06:35.652259+00:00"
+  },
+  "confidence": {
+    "description": "Campo 'confidence' propagato dall'agente 'intent_classifier' (type: marshalled_llm).",
+    "value": null,
+    "agents": [
+      "intent_classifier"
+    ],
+    "produced_by": "agent",
+    "message_id": "",
+    "created_at": "2026-10-27T14:06:35.652271+00:00"
+  },
+  "intents": {
+    "description": "",
+    "value": "  - lookup: retrieve specific records or values (show, list, find, what is the value of ...).\n\n  - aggregation: count, sum, average, minimum or maximum over a set of records.\n\n  - comparison: compare values between two or more entities, groups or periods.\n\n  - trend: how a value changes over time.\n\n  - ranking: the top or bottom N items according to some measure.\n\n  - schema: questions about the structure of the database (tables, columns, which data is available).\n\n  - not_a_data_query: greetings, small talk or anything that does not ask for data.",
+    "agents": [],
+    "produced_by": "static_bot_context",
+    "message_id": "",
+    "created_at": ""
+  },
+  "domain_description": {
+    "description": "",
+    "value": null,
+    "agents": [],
+    "produced_by": "static_bot_context",
+    "message_id": "",
+    "created_at": ""
+  }
+}
